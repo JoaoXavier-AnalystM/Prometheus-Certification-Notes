@@ -7,6 +7,7 @@ O conteúdo está disponível em **português e inglês**, com navegação adapt
 ## Acesso
 
 - **Produção:** [pca-notes.jxops.com.br](https://pca-notes.jxops.com.br/)
+<img width="1886" height="932" alt="image" src="https://github.com/user-attachments/assets/d2c8e3b9-f910-4f27-9c9c-1a179c23393e" />
 
 ## O que você encontra
 
